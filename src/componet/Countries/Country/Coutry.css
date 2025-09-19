@@ -1,0 +1,26 @@
+.Country {
+  border: 2px solid rgb(182, 0, 27);
+  border-radius: 10px;
+  padding: 10px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.country_info{
+  /* display: flex; */
+  justify-content: space-between;
+}
+.contry_container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.country_visited{
+  background-color: rgb(245, 173, 91);
+}
+.visited_flag{
+  width: 50px;
+ display: flex;
+ gap: 10px;
+ border-radius: 10px;
+}
